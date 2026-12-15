@@ -7,7 +7,7 @@ Built from *Financial Advisor Matching Platform: Concept Brief* (8 Dec 2026), un
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Domain** | `owomentor.site` | Not in the brief. A working value only. Use a domain you own that matches your AWS application email. |
-| **Business email** | `hello@owomentor.site` | A working value. It must be a real mailbox on that domain. |
+| **Business email** | `moyin@owomentor.site` | A working value. It must be a real mailbox on that domain. |
 | **Founder** | Moyin Ayeni, Founder & CEO | Shown on the home page, About (`#team`), the footer and structured data. Add a LinkedIn URL and photo in `founders` if you have them; the card shows initials until then. |
 | **Legal entity and country** | none | Shown when provided. Without a country, the Terms have no governing-law clause. |
 
@@ -34,4 +34,4 @@ Built from *Financial Advisor Matching Platform: Concept Brief* (8 Dec 2026), un
 
 ## 4. Cross-page consistency
 
-Every page and the metadata read from `config.json`: OwoMentor · www.owomentor.site · hello@owomentor.site · founded 2026 · building initial product · first market Nigeria · AWS proposed only · prices not set · gives no advice and holds no money. The build fails on broken internal links, missing anchors, more than one `<h1>`, or placeholder text.
+Every page and the metadata read from `config.json`: OwoMentor · www.owomentor.site · moyin@owomentor.site · founded 2026 · building initial product · first market Nigeria · AWS proposed only · prices not set · gives no advice and holds no money. The build fails on broken internal links, missing anchors, more than one `<h1>`, or placeholder text.
