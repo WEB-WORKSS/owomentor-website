@@ -66,6 +66,7 @@ export function founderCards(c) {
       <span class="role">${esc(f.title)}, ${esc(c.name)}</span>
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
+      ${c.companyLinkedin ? `<div><a class="arrow-link" href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} on LinkedIn</a></div>` : ''}
     </article>`).join('')}</div>`;
 }
 const founderLine = (c) => c.founders.map((f) => `<a href="/about/#team">${esc(f.name)}</a>${f.title && f.title !== 'Founder' ? `, ${esc(f.title)}` : ''}`).join('; ');
